@@ -1,0 +1,340 @@
+.page {
+    margin: 0;
+    background-color: #FFFFFF;
+    color: #0A0A0A;
+    font-family: Arial, sans-serif;
+}
+
+.navigation {
+    background-color: #FFFFFF;
+    border-bottom: 4px solid #0A0A0A;
+    padding: 16px 0;
+    margin-bottom: 40px;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 900;
+    color: #0A0A0A;
+    text-decoration: none;
+}
+
+.logo-blue {
+    color: #1746FF;
+}
+
+.logo:hover {
+    color: #0A0A0A;
+}
+
+.menu {
+    display: flex;
+}
+
+.menu-link {
+    color: #0A0A0A;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 10px 20px;
+    transition: all 0.3s;
+}
+
+.menu-link:hover {
+    background-color: #0A0A0A;
+    color: #FFFFFF;
+}
+
+.menu-link.active {
+    background-color: #1746FF;
+    color: #FFFFFF;
+}
+
+/* Главный экран */
+.hero {
+    border: 4px solid #0A0A0A;
+    background-color: #FFFFFF;
+    box-shadow: 10px 10px 0 #1746FF;
+}
+
+/* Левая часть */
+.hero-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px;
+}
+
+.hero-label {
+    background-color: #0A0A0A;
+    color: #FFFFFF;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.hero-title {
+    font-size: 80px;
+    font-weight: 900;
+    line-height: 0.9;
+    margin-bottom: 24px;
+}
+
+.hero-blue {
+    color: #1746FF;
+}
+
+.hero-description {
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 30px;
+}
+
+/* Кнопка */
+.hero-button {
+    background-color: #1746FF;
+    color: #FFFFFF;
+    border: 3px solid #0A0A0A;
+    padding: 14px 24px;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 5px 5px 0 #0A0A0A;
+    transition: all 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #0A0A0A;
+    color: #FFFFFF;
+    box-shadow: 5px 5px 0 #1746FF;
+}
+
+/* Правая часть */
+.hero-picture {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #0A0A0A;
+}
+
+.hero-image {
+    width: 100%;
+}
+
+.hero-caption {
+    background-color: #0A0A0A;
+    color: #FFFFFF;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: right;
+}
+
+/* Раздел персонажей */
+.characters {
+    margin-top: 80px;
+    margin-bottom: 60px;
+}
+
+.section-title {
+    font-size: 36px;
+    font-weight: 900;
+    border-bottom: 4px solid #0A0A0A;
+    padding-bottom: 12px;
+    margin-bottom: 30px;
+}
+
+.section-number {
+    color: #1746FF;
+}
+
+/* Карточки персонажей */
+.character-card {
+    background-color: #FFFFFF;
+    border: 4px solid #0A0A0A;
+    box-shadow: 7px 7px 0 #0A0A0A;
+    transition: all 0.3s;
+    display: block;
+    text-decoration: none;
+    color: #0A0A0A;
+}
+
+.character-image {
+    width: 100%;
+    display: block;
+}
+
+.character-info {
+    border-top: 4px solid #0A0A0A;
+    padding: 20px;
+    transition: all 0.3s;
+}
+
+.character-name {
+    font-size: 26px;
+    font-weight: 900;
+    margin-bottom: 5px;
+}
+
+.character-english {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1746FF;
+    transition: all 0.3s;
+}
+
+/* Эффекты при наведении */
+.character-card:hover {
+    border-color: #1746FF;
+    box-shadow: 10px 10px 0 #1746FF;
+}
+
+.character-card:hover .character-info {
+    background-color: #1746FF;
+    border-color: #1746FF;
+    color: #FFFFFF;
+}
+
+.character-card:hover .character-english {
+    color: #FFFFFF;
+}
+
+/* Страница персонажа */
+.profile {
+    border: 4px solid #0A0A0A;
+    box-shadow: 10px 10px 0 #1746FF;
+}
+
+.profile-picture {
+    background-color: #0A0A0A;
+}
+
+.profile-image {
+    display: block;
+    width: 100%;
+}
+
+.profile-caption {
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 12px 20px;
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px;
+}
+
+.profile-name {
+    font-size: 52px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.profile-description {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.profile-subtitle {
+    font-size: 24px;
+    font-weight: 900;
+    margin-bottom: 16px;
+    border-left: 6px solid #1746FF;
+    padding-left: 12px;
+}
+
+.profile-data {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    border-bottom: 2px solid #0A0A0A;
+    padding: 12px 0;
+}
+
+.profile-text {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+.profile-back {
+    margin-bottom: 80px;
+}
+
+/* Ссылки внутри текста */
+.text-link {
+    color: #1746FF;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.text-link:hover {
+    color: #0A0A0A;
+    text-decoration: underline;
+}
+
+/* Глоссарий */
+.term {
+    border: 3px solid #0A0A0A;
+    padding: 24px;
+    height: 100%;
+    box-shadow: 5px 5px 0 #0A0A0A;
+    transition: all 0.3s;
+}
+
+.term:hover {
+    border-color: #1746FF;
+    box-shadow: 7px 7px 0 #1746FF;
+}
+
+.term-title {
+    font-size: 24px;
+    font-weight: 900;
+    margin-bottom: 16px;
+}
+
+.term-description {
+    font-size: 17px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.glossary-picture {
+    width: 70%;
+    margin: 40px auto 80px;
+    border: 4px solid #0A0A0A;
+    box-shadow: 8px 8px 0 #1746FF;
+}
+
+/* Модальное окно Bootstrap */
+.zoom-image {
+    cursor: pointer;
+}
+
+.manga-modal {
+    border: 4px solid #0A0A0A;
+    border-radius: 0;
+    box-shadow: 8px 8px 0 #1746FF;
+}
+
+.manga-modal-header {
+    background-color: #1746FF;
+    color: #FFFFFF;
+    border-radius: 0;
+    border-bottom: 4px solid #0A0A0A;
+}
+
+.manga-modal-title {
+    font-size: 24px;
+    font-weight: 900;
+}

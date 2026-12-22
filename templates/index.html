@@ -1,0 +1,101 @@
+{% extends "__layout.html" %}
+
+{% block content %}
+
+<div class="container">
+
+    <div class="hero row g-0">
+
+        <div class="col-md-5 hero-info">
+
+            <div class="hero-label">
+                サッカー漫画 / FOOTBALL MANGA
+            </div>
+
+            <h1 class="hero-title">
+                BLUE<br>
+                <span class="hero-blue">LOCK</span>
+            </h1>
+
+            <p class="hero-description">
+                Триста нападающих. Одна цель.
+                Стать лучшим эгоистом в мире.
+            </p>
+
+            <a class="hero-button" href="#characters">
+                ПЕРСОНАЖИ →
+            </a>
+
+        </div>
+
+        <div class="col-md-7 hero-picture">
+
+            <img class="hero-image" src="/static/images/banner.png" alt="Исаги Ёити наносит удар по воротам">
+
+            <div class="hero-caption">
+                BLUE LOCK / ГЛАВА 54
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="characters" class="characters">
+
+        <h2 class="section-title">
+            <span class="section-number">01 /</span>
+            ПЕРСОНАЖИ
+        </h2>
+        <div class="row">
+
+            <!-- Исаги -->
+            <div class="col-md-4 mb-4">
+
+                <a class="character-card" href="/isagi">
+
+                    <img class="character-image" src="/static/images/isagi.jpg" alt="Исаги Ёити">
+
+                    <div class="character-info">
+                        <h3 class="character-name">ИСАГИ ЁИТИ</h3>
+                        <div class="character-english">YOICHI ISAGI</div>
+                    </div>
+
+                </a>
+
+            </div>
+
+            <!-- Наги -->
+            <div class="col-md-4 mb-4">
+                <a class="character-card" href="/nagi">
+
+                    <img class="character-image" src="/static/images/nagi.jpg" alt="Наги Сэйсиро">
+
+                    <div class="character-info">
+                        <h3 class="character-name">НАГИ СЭЙСИРО</h3>
+                        <div class="character-english">SEISHIRO NAGI</div>
+                    </div>
+
+                </a>
+            </div>
+
+            <!-- Бачира -->
+            <div class="col-md-4 mb-4">
+                <a class="character-card" href="/bachira">
+
+                    <img class="character-image" src="/static/images/bachira.jpg" alt="Бачира Мэгуру">
+
+                    <div class="character-info">
+                        <h3 class="character-name">БАЧИРА МЭГУРУ</h3>
+                        <div class="character-english">MEGURU BACHIRA</div>
+                    </div>
+
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

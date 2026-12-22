@@ -1,0 +1,146 @@
+{% extends "__layout.html" %}
+
+{% block content %}
+
+<div class="container">
+
+    <div class="profile row g-0">
+
+        <div class="col-md-5 profile-picture">
+
+            <img class="profile-image zoom-image" src="/static/images/nagi.jpg" alt="Портрет Наги Сэйсиро"
+                data-bs-toggle="modal" data-bs-target="#nagiModal">
+            <div class="profile-caption">
+                NAGI SEISHIRO / 凪 誠士郎
+            </div>
+        </div>
+
+        <div class="col-md-7 profile-info">
+
+            <div class="hero-label">
+                BLUE LOCK / PLAYER 02
+            </div>
+
+            <h1 class="profile-name">
+                НАГИ <span class="hero-blue">СЭЙСИРО</span>
+            </h1>
+
+            <p class="profile-description">
+                Одарённый нападающий, обладающий невероятным
+                контролем мяча. Несмотря на свою ленивую
+                натуру, Наги способен выполнять сложнейшие
+                технические приёмы с удивительной лёгкостью.
+            </p>
+
+            <h2 class="profile-subtitle">ХАРАКТЕРИСТИКИ</h2>
+
+            <div class="profile-data">
+                <strong>Позиция</strong>
+                <span>Нападающий</span>
+            </div>
+
+            <div class="profile-data">
+                <strong>Сильная сторона</strong>
+                <span>Контроль мяча</span>
+            </div>
+
+            <div class="profile-data">
+                <strong>Фирменный приём</strong>
+                <span>Обработка мяча в воздухе</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="characters">
+
+        <h2 class="section-title">
+            <span class="section-number">01 /</span>
+            БИОГРАФИЯ
+        </h2>
+
+        <p class="profile-text">
+            До знакомства с футболом Наги предпочитал
+            проводить свободное время за мобильными играми.
+            Его талант случайно заметил Рео Микагэ,
+            который предложил ему начать играть в футбол.
+        </p>
+
+        <p class="profile-text">
+            Попав в Blue Lock, Наги постепенно начинает
+            испытывать настоящий интерес к соревнованиям.
+            Особую роль в его развитии сыграла встреча с
+            <a class="text-link" href="/isagi">Исаги Ёити</a>,
+            который заставил его по-новому взглянуть на футбол.
+        </p>
+
+    </div>
+
+    <div class="characters">
+
+        <h2 class="section-title">
+            <span class="section-number">02 /</span>
+            СПОСОБНОСТИ
+        </h2>
+
+        <h3 class="profile-subtitle">КОНТРОЛЬ МЯЧА</h3>
+
+        <p class="profile-text">
+            Наги способен практически мгновенно остановить
+            мяч после сложной передачи и подготовить его
+            для последующего удара.
+        </p>
+
+        <h3 class="profile-subtitle">ИМПРОВИЗАЦИЯ</h3>
+
+        <p class="profile-text">
+            Благодаря природной координации и техническому
+            мастерству Наги способен находить нестандартные
+            решения даже в самых сложных игровых ситуациях.
+        </p>
+
+    </div>
+
+    <div class="profile-back">
+        <a class="hero-button" href="/#characters">
+            ← ВСЕ ПЕРСОНАЖИ
+        </a>
+    </div>
+
+</div>
+
+<!-- Модальное окно -->
+<div class="modal fade" id="nagiModal" tabindex="-1">
+
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+
+        <div class="modal-content manga-modal">
+
+            <div class="modal-header manga-modal-header">
+
+                <h2 class="modal-title manga-modal-title">
+                    НАГИ СЭЙСИРО
+                </h2>
+
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Закрыть">
+                </button>
+
+            </div>
+
+            <div class="modal-body p-0">
+
+                <img class="profile-image" src="/static/images/nagi.jpg" alt="Наги Сэйсиро крупным планом">
+
+            </div>
+
+            <div class="hero-caption">
+                BLUE LOCK / PLAYER 02
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+{% endblock %}

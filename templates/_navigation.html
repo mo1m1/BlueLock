@@ -1,0 +1,25 @@
+<nav class="navigation">
+
+    <div class="container d-flex justify-content-between align-items-center flex-wrap">
+
+        <a class="logo" href="/">
+            BLUE<span class="logo-blue">LOCK</span>
+        </a>
+
+        <div class="menu flex-wrap">
+
+            {% for item in nav %}
+
+            <a class="menu-link {% if item.title == name %}active{% endif %}" href="{{ item.URL }}">
+
+                {{ item.title }}
+
+            </a>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</nav>

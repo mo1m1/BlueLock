@@ -1,0 +1,149 @@
+{% extends "__layout.html" %}
+
+{% block content %}
+
+<div class="container">
+
+    <div class="profile row g-0">
+
+        <div class="col-md-5 profile-picture">
+
+            <img class="profile-image zoom-image" src="/static/images/isagi.jpg" alt="Портрет Исаги Ёити"
+                data-bs-toggle="modal" data-bs-target="#isagiModal">
+
+            <div class="profile-caption">
+                ISAGI YOICHI / 潔 世一
+            </div>
+
+        </div>
+
+        <div class="col-md-7 profile-info">
+
+            <div class="hero-label">
+                BLUE LOCK / PLAYER 01
+            </div>
+
+            <h1 class="profile-name">
+                ИСАГИ <span class="hero-blue">ЁИТИ</span>
+            </h1>
+
+            <p class="profile-description">
+                Главный герой Blue Lock. Молодой нападающий,
+                мечтающий стать лучшим футболистом мира.
+                Его главное преимущество — способность
+                анализировать происходящее на поле и
+                предугадывать действия других игроков.
+            </p>
+
+            <h2 class="profile-subtitle">ХАРАКТЕРИСТИКИ</h2>
+
+            <div class="profile-data">
+                <strong>Позиция</strong>
+                <span>Нападающий</span>
+            </div>
+
+            <div class="profile-data">
+                <strong>Сильная сторона</strong>
+                <span>Видение поля</span>
+            </div>
+
+            <div class="profile-data">
+                <strong>Фирменный удар</strong>
+                <span>Удар в одно касание</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="characters">
+
+        <h2 class="section-title">
+            <span class="section-number">01 /</span>
+            БИОГРАФИЯ
+        </h2>
+
+        <p class="profile-text">
+            После поражения в решающем матче школьного
+            турнира Исаги получает приглашение в проект
+            Blue Lock. В этом матче он предпочёл отдать
+            передачу товарищу по команде, хотя мог
+            самостоятельно пробить по воротам.
+        </p>
+
+        <p class="profile-text">
+            В проекте Исаги предстоит пересмотреть своё
+            отношение к футболу, научиться самостоятельно
+            принимать решения и раскрыть собственный
+            потенциал нападающего.
+        </p>
+
+    </div>
+
+    <div class="characters">
+
+        <h2 class="section-title">
+            <span class="section-number">02 /</span>
+            СПОСОБНОСТИ
+        </h2>
+
+        <h3 class="profile-subtitle">ВИДЕНИЕ ПОЛЯ</h3>
+
+        <p class="profile-text">
+            Исаги анализирует расположение игроков,
+            замечает свободные зоны и определяет
+            наиболее выгодную позицию для атаки.
+        </p>
+
+        <h3 class="profile-subtitle">УДАР В ОДНО КАСАНИЕ</h3>
+
+        <p class="profile-text">
+            Исаги наносит удар сразу после передачи,
+            не тратя время на предварительную обработку
+            мяча.
+        </p>
+
+    </div>
+
+    <div class="profile-back">
+        <a class="hero-button" href="/#characters">
+            ← ВСЕ ПЕРСОНАЖИ
+        </a>
+    </div>
+
+</div>
+
+<!-- Модальное окно -->
+<div class="modal fade" id="isagiModal" tabindex="-1">
+
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+
+        <div class="modal-content manga-modal">
+
+            <div class="modal-header manga-modal-header">
+
+                <h2 class="modal-title manga-modal-title">
+                    ИСАГИ ЁИТИ
+                </h2>
+
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Закрыть">
+                </button>
+
+            </div>
+
+            <div class="modal-body p-0">
+
+                <img class="profile-image" src="/static/images/isagi.jpg" alt="Исаги Ёити крупным планом">
+
+            </div>
+
+            <div class="hero-caption">
+                BLUE LOCK / PLAYER 01
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+{% endblock %}

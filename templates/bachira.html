@@ -1,0 +1,146 @@
+{% extends "__layout.html" %}
+
+{% block content %}
+
+<div class="container">
+
+    <div class="profile row g-0">
+
+        <div class="col-md-5 profile-picture">
+
+            <img class="profile-image zoom-image" src="/static/images/bachira.jpg" alt="Портрет Бачиры Мэгуру"
+                data-bs-toggle="modal" data-bs-target="#bachiraModal">
+            <div class="profile-caption">
+                BACHIRA MEGURU / 蜂楽 廻
+            </div>
+        </div>
+
+        <div class="col-md-7 profile-info">
+
+            <div class="hero-label">
+                BLUE LOCK / PLAYER 03
+            </div>
+
+            <h1 class="profile-name">
+                БАЧИРА <span class="hero-blue">МЭГУРУ</span>
+            </h1>
+
+            <p class="profile-description">
+                Энергичный и непредсказуемый нападающий.
+                Бачира отличается свободным стилем игры,
+                великолепным дриблингом и способностью
+                обыгрывать сразу нескольких соперников.
+            </p>
+
+            <h2 class="profile-subtitle">ХАРАКТЕРИСТИКИ</h2>
+
+            <div class="profile-data">
+                <strong>Позиция</strong>
+                <span>Нападающий</span>
+            </div>
+
+            <div class="profile-data">
+                <strong>Сильная сторона</strong>
+                <span>Дриблинг</span>
+            </div>
+
+            <div class="profile-data">
+                <strong>Стиль игры</strong>
+                <span>Импровизация</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="characters">
+
+        <h2 class="section-title">
+            <span class="section-number">01 /</span>
+            БИОГРАФИЯ
+        </h2>
+
+        <p class="profile-text">
+            С самого детства Бачира увлекался футболом.
+            Его необычный стиль игры часто оставался
+            непонятным для сверстников, поэтому он
+            представлял себе воображаемого монстра,
+            подсказывающего ему решения на поле.
+        </p>
+
+        <p class="profile-text">
+            В проекте Blue Lock он знакомится с
+            <a class="text-link" href="/isagi">Исаги Ёити</a>,
+            в котором находит партнёра, способного
+            понимать его нестандартные действия.
+        </p>
+
+    </div>
+
+    <div class="characters">
+
+        <h2 class="section-title">
+            <span class="section-number">02 /</span>
+            СПОСОБНОСТИ
+        </h2>
+
+        <h3 class="profile-subtitle">ДРИБЛИНГ</h3>
+
+        <p class="profile-text">
+            Бачира использует финты, резкие изменения
+            направления и скорости движения, чтобы
+            проходить защитников соперника.
+        </p>
+
+        <h3 class="profile-subtitle">КРЕАТИВНЫЕ ПЕРЕДАЧИ</h3>
+
+        <p class="profile-text">
+            Бачира умеет выполнять неожиданные передачи,
+            создавая голевые моменты для партнёров
+            по команде.
+        </p>
+
+    </div>
+
+    <div class="profile-back">
+        <a class="hero-button" href="/#characters">
+            ← ВСЕ ПЕРСОНАЖИ
+        </a>
+    </div>
+
+</div>
+
+<!-- Модальное окно -->
+<div class="modal fade" id="bachiraModal" tabindex="-1">
+
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+
+        <div class="modal-content manga-modal">
+
+            <div class="modal-header manga-modal-header">
+
+                <h2 class="modal-title manga-modal-title">
+                    БАЧИРА МЭГУРУ
+                </h2>
+
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Закрыть">
+                </button>
+
+            </div>
+
+            <div class="modal-body p-0">
+
+                <img class="profile-image" src="/static/images/bachira.jpg" alt="Бачира Мэгуру крупным планомм">
+
+            </div>
+
+            <div class="hero-caption">
+                BLUE LOCK / PLAYER 03
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+{% endblock %}
